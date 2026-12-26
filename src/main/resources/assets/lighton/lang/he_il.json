@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "מצית",
+  "item.lighton.flashlight": "פנס",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "מקורות האור של משחק הבסיס (ניסיוני)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "לפידים, מנורות, לבה ומקורות אור אחרים משתמשים בתאורה של Light On! גם בעולם וגם ביד. ייתכנו תקלות תאורה וירידה בקצב הפריימים. האפשרות כבויה כברירת מחדל.",
+  "item.lighton.battery": "סוללה",
+  "item.lighton.battery.hint": "כשהפנס ביד השנייה, יש להחזיק את Shift וללחוץ על לחצן העכבר הימני",
+  "subtitles.lighton.flashlight_on": "הפנס נדלק",
+  "subtitles.lighton.flashlight_off": "הפנס כבה"
+}

@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "قدّاحة",
+  "item.lighton.flashlight": "مصباح يدوي",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "مصادر الضوء الأصلية (تجريبي)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "تستخدم المشاعل والمصابيح والحمم وغيرها إضاءة Light On! سواء وُضعت في العالم أو حُملت باليد. قد تحدث أخطاء في الإضاءة وينخفض معدل الإطارات. الخيار معطّل افتراضيًا.",
+  "item.lighton.battery": "بطارية",
+  "item.lighton.battery.hint": "أمسك المصباح باليد الأخرى واضغط مطولًا على Shift ثم انقر بزر الفأرة الأيمن",
+  "subtitles.lighton.flashlight_on": "تشغيل المصباح اليدوي",
+  "subtitles.lighton.flashlight_off": "إطفاء المصباح اليدوي"
+}

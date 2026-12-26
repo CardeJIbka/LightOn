@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Korek api gas",
+  "item.lighton.flashlight": "Senter",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Sumber cahaya bawaan (eksperimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Obor, lampu, lava, dan sumber cahaya lainnya menggunakan pencahayaan Light On! saat ditempatkan di dunia atau dipegang. Dapat menyebabkan gangguan pencahayaan dan penurunan FPS. Nonaktif secara bawaan.",
+  "item.lighton.battery": "Baterai",
+  "item.lighton.battery.hint": "Pegang senter di tangan lainnya, lalu tahan Shift dan klik kanan",
+  "subtitles.lighton.flashlight_on": "Senter dinyalakan",
+  "subtitles.lighton.flashlight_off": "Senter dimatikan"
+}

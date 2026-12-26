@@ -1,0 +1,16 @@
+{
+  "flashlight_on": {
+    "subtitle": "subtitles.lighton.flashlight_on",
+    "sounds": [
+      "lighton:flashlight_on1",
+      "lighton:flashlight_on2"
+    ]
+  },
+  "flashlight_off": {
+    "subtitle": "subtitles.lighton.flashlight_off",
+    "sounds": [
+      "lighton:flashlight_off1",
+      "lighton:flashlight_off2"
+    ]
+  }
+}

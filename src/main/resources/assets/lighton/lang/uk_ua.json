@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Запальничка",
+  "item.lighton.flashlight": "Ліхтарик",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Стандартні джерела світла (експериментально)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Смолоскипи, ліхтарі, лава та інші джерела у світі й у руці використовують освітлення Light On! Можливі графічні помилки й зниження FPS. Типово вимкнено.",
+  "item.lighton.battery": "Батарейка",
+  "item.lighton.battery.hint": "Тримайте ліхтарик в іншій руці й натисніть Shift + ПКМ",
+  "subtitles.lighton.flashlight_on": "Ліхтарик вмикається",
+  "subtitles.lighton.flashlight_off": "Ліхтарик вимикається"
+}

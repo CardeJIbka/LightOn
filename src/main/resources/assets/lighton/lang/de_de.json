@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Feuerzeug",
+  "item.lighton.flashlight": "Taschenlampe",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Lichtquellen des Grundspiels (experimentell)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Fackeln, Lampen, Lava und andere Lichtquellen nutzen in der Welt und in der Hand die Beleuchtung von Light On! Beleuchtungsfehler und FPS-Einbrüche sind möglich. Standardmäßig deaktiviert.",
+  "item.lighton.battery": "Batterie",
+  "item.lighton.battery.hint": "Halte die Taschenlampe in der anderen Hand und drücke Umschalt + Rechtsklick",
+  "subtitles.lighton.flashlight_on": "Taschenlampe wird eingeschaltet",
+  "subtitles.lighton.flashlight_off": "Taschenlampe wird ausgeschaltet"
+}

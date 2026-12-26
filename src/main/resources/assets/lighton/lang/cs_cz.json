@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Zapalovač",
+  "item.lighton.flashlight": "Svítilna",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Zdroje světla ze základní hry (experimentální)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Pochodně, lampy, láva a další zdroje ve světě i v ruce využívají osvětlení Light On! Může docházet k chybám osvětlení a poklesu FPS. Ve výchozím nastavení vypnuto.",
+  "item.lighton.battery": "Baterie",
+  "item.lighton.battery.hint": "Se svítilnou v druhé ruce podrž Shift a klikni pravým tlačítkem myši",
+  "subtitles.lighton.flashlight_on": "Svítilna se zapíná",
+  "subtitles.lighton.flashlight_off": "Svítilna se vypíná"
+}

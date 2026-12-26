@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Zapaľovač",
+  "item.lighton.flashlight": "Svietidlo",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Zdroje svetla zo základnej hry (experimentálne)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Fakle, lampy, láva a ďalšie zdroje vo svete aj v ruke využívajú osvetlenie Light On! Môžu sa vyskytnúť chyby osvetlenia a poklesy FPS. Predvolene vypnuté.",
+  "item.lighton.battery": "Batéria",
+  "item.lighton.battery.hint": "So svietidlom v druhej ruke podrž Shift a klikni pravým tlačidlom myši",
+  "subtitles.lighton.flashlight_on": "Svietidlo sa zapína",
+  "subtitles.lighton.flashlight_off": "Svietidlo sa vypína"
+}

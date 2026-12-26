@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "ไฟแช็ก",
+  "item.lighton.flashlight": "ไฟฉาย",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "แหล่งกำเนิดแสงดั้งเดิม (ทดลอง)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "คบเพลิง โคมไฟ ลาวา และแหล่งกำเนิดแสงอื่น ๆ จะใช้แสงของ Light On! ทั้งเมื่อวางไว้ในโลกและเมื่อถืออยู่ อาจเกิดปัญหาด้านแสงและทำให้ FPS ลดลง ปิดไว้ตามค่าเริ่มต้น",
+  "item.lighton.battery": "ถ่านไฟฉาย",
+  "item.lighton.battery.hint": "ถือไฟฉายไว้ในมืออีกข้าง แล้วกด Shift ค้างไว้และคลิกขวา",
+  "subtitles.lighton.flashlight_on": "เปิดไฟฉาย",
+  "subtitles.lighton.flashlight_off": "ปิดไฟฉาย"
+}

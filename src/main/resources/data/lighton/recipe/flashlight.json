@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IGI",
+    "IUI",
+    " B "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "U": {
+      "item": "minecraft:stone_button"
+    },
+    "B": {
+      "item": "lighton:battery"
+    }
+  },
+  "result": {
+    "id": "lighton:flashlight",
+    "count": 1
+  }
+}

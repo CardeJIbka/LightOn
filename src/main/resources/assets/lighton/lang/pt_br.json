@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Isqueiro",
+  "item.lighton.flashlight": "Lanterna de mão",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Fontes de luz do jogo base (experimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Tochas, lâmpadas, lava e outras fontes de luz usam a iluminação do Light On! no mundo e na mão. Pode causar falhas de iluminação e quedas de FPS. Desativado por padrão.",
+  "item.lighton.battery": "Pilha",
+  "item.lighton.battery.hint": "Com a lanterna na outra mão, segure Shift e clique com o botão direito",
+  "subtitles.lighton.flashlight_on": "A lanterna é ligada",
+  "subtitles.lighton.flashlight_off": "A lanterna é desligada"
+}

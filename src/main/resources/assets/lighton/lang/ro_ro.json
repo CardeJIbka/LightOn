@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Brichetă",
+  "item.lighton.flashlight": "Lanternă",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Surse de lumină din jocul de bază (experimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Torțele, lămpile, lava și alte surse folosesc iluminarea Light On! atât în lume, cât și în mână. Pot apărea erori de iluminare și scăderi de FPS. Opțiunea este dezactivată implicit.",
+  "item.lighton.battery": "Baterie",
+  "item.lighton.battery.hint": "Cu lanterna în cealaltă mână, apasă Shift și fă clic dreapta",
+  "subtitles.lighton.flashlight_on": "Lanterna se aprinde",
+  "subtitles.lighton.flashlight_off": "Lanterna se stinge"
+}

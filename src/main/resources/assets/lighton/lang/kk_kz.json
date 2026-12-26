@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Оттық",
+  "item.lighton.flashlight": "Қолшам",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Стандартты жарық көздері (сынақ нұсқасы)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Әлемдегі және қолдағы алаулар, шамдар, лава және басқа жарық көздері Light On! жарықтандыруын қолданады. Жарықтандыруда қателер пайда болып, FPS төмендеуі мүмкін. Әдепкіде өшірулі.",
+  "item.lighton.battery": "Батарея",
+  "item.lighton.battery.hint": "Қолшамды екінші қолға ұстап, Shift пернесі мен тінтуірдің оң жақ батырмасын басыңыз",
+  "subtitles.lighton.flashlight_on": "Қолшам қосылды",
+  "subtitles.lighton.flashlight_off": "Қолшам өшті"
+}

@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Зажигалка",
+  "item.lighton.flashlight": "Фонарик",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Свет от ванильных источников (экспериментально)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Факелы, фонари, лава и прочее (на блоках и в руке) светят по-новому. Функция экспериментальная: возможны странности со светом и просадки FPS. По умолчанию выключена.",
+  "item.lighton.battery": "Батарейка",
+  "item.lighton.battery.hint": "Shift + ПКМ, когда фонарик в другой руке",
+  "subtitles.lighton.flashlight_on": "Фонарик включается",
+  "subtitles.lighton.flashlight_off": "Фонарик выключается"
+}

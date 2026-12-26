@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Αναπτήρας",
+  "item.lighton.flashlight": "Φακός",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Πηγές φωτός του βασικού παιχνιδιού (πειραματικό)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Οι δάδες, οι λάμπες, η λάβα και άλλες πηγές φωτός χρησιμοποιούν τον φωτισμό του Light On! τόσο στον κόσμο όσο και στο χέρι. Ενδέχεται να προκύψουν σφάλματα φωτισμού και πτώση των FPS. Απενεργοποιημένο από προεπιλογή.",
+  "item.lighton.battery": "Μπαταρία",
+  "item.lighton.battery.hint": "Με τον φακό στο άλλο χέρι, κράτησε πατημένο το Shift και κάνε δεξί κλικ",
+  "subtitles.lighton.flashlight_on": "Ο φακός ανάβει",
+  "subtitles.lighton.flashlight_off": "Ο φακός σβήνει"
+}

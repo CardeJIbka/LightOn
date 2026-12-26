@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "打火机",
+  "item.lighton.flashlight": "手电筒",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "原版光源（实验性）",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "让放置在世界中或拿在手中的火把、灯、熔岩等光源使用 Light On! 的照明效果。可能出现光照异常或帧率下降。默认关闭。",
+  "item.lighton.battery": "电池",
+  "item.lighton.battery.hint": "另一只手拿着手电筒时，按住 Shift 并单击鼠标右键",
+  "subtitles.lighton.flashlight_on": "手电筒开启",
+  "subtitles.lighton.flashlight_off": "手电筒关闭"
+}

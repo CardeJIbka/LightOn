@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Mechero",
+  "item.lighton.flashlight": "Linterna",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Fuentes de luz del juego base (experimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Las antorchas, las lámparas, la lava y otras fuentes de luz usan la iluminación de Light On! tanto en el mundo como en la mano. Puede causar fallos de iluminación y bajadas de FPS. Desactivado por defecto.",
+  "item.lighton.battery": "Pila",
+  "item.lighton.battery.hint": "Con la linterna en la otra mano, pulsa Mayús + clic derecho",
+  "subtitles.lighton.flashlight_on": "Se enciende la linterna",
+  "subtitles.lighton.flashlight_off": "Se apaga la linterna"
+}

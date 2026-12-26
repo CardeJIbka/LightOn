@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Запалка",
+  "item.lighton.flashlight": "Фенерче",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Стандартни източници на светлина (експериментално)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Факлите, лампите, лавата и другите източници в света и в ръката използват осветлението на Light On! Възможни са грешки в осветлението и спадове на FPS. Изключено по подразбиране.",
+  "item.lighton.battery": "Батерия",
+  "item.lighton.battery.hint": "Дръжте фенерчето в другата ръка и натиснете Shift + десен бутон на мишката",
+  "subtitles.lighton.flashlight_on": "Фенерчето се включва",
+  "subtitles.lighton.flashlight_off": "Фенерчето се изключва"
+}

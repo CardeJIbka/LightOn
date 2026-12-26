@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.cardejibka.lighton.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ItemInHandRendererMixin", "LightTextureMixin", "EntityRenderDispatcherMixin", "ClientLevelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

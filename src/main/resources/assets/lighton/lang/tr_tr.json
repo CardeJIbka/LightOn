@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Çakmak",
+  "item.lighton.flashlight": "El feneri",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Temel oyunun ışık kaynakları (deneysel)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Meşaleler, lambalar, lav ve diğer ışık kaynakları hem dünyada hem de elde Light On! aydınlatmasını kullanır. Aydınlatma hatalarına ve FPS düşüşlerine yol açabilir. Varsayılan olarak kapalıdır.",
+  "item.lighton.battery": "Pil",
+  "item.lighton.battery.hint": "El feneri diğer elindeyken Shift tuşunu basılı tutup sağ tıkla",
+  "subtitles.lighton.flashlight_on": "El feneri açıldı",
+  "subtitles.lighton.flashlight_off": "El feneri kapatıldı"
+}

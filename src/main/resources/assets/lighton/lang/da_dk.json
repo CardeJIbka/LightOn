@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Lighter",
+  "item.lighton.flashlight": "Lommelygte",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Lyskilder fra grundspillet (eksperimentelt)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Fakler, lamper, lava og andre lyskilder bruger belysningen fra Light On! både i verden og i hånden. Kan give lysfejl og lavere billedhastighed. Slået fra som standard.",
+  "item.lighton.battery": "Batteri",
+  "item.lighton.battery.hint": "Hold lommelygten i den anden hånd, og tryk på Skift + højreklik",
+  "subtitles.lighton.flashlight_on": "Lommelygten tændes",
+  "subtitles.lighton.flashlight_off": "Lommelygten slukkes"
+}

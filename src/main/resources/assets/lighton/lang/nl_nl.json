@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Aansteker",
+  "item.lighton.flashlight": "Zaklamp",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Lichtbronnen uit het basisspel (experimenteel)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Fakkels, lampen, lava en andere lichtbronnen gebruiken de verlichting van Light On! in de wereld en in je hand. Dit kan verlichtingsfouten en een lagere FPS veroorzaken. Standaard uitgeschakeld.",
+  "item.lighton.battery": "Batterij",
+  "item.lighton.battery.hint": "Houd de zaklamp in je andere hand en klik met rechts terwijl je Shift ingedrukt houdt",
+  "subtitles.lighton.flashlight_on": "Zaklamp gaat aan",
+  "subtitles.lighton.flashlight_off": "Zaklamp gaat uit"
+}

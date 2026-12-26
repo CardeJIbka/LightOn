@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "लाइटर",
+  "item.lighton.flashlight": "टॉर्च",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "मूल गेम के प्रकाश स्रोत (प्रायोगिक)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "मशालें, लैंप, लावा और दूसरे प्रकाश स्रोत दुनिया में रखे जाने या हाथ में पकड़े जाने पर Light On! की रोशनी का उपयोग करते हैं। रोशनी में गड़बड़ी हो सकती है और FPS घट सकता है। यह विकल्प डिफ़ॉल्ट रूप से बंद है।",
+  "item.lighton.battery": "बैटरी",
+  "item.lighton.battery.hint": "दूसरे हाथ में टॉर्च पकड़कर Shift दबाए रखें और दायाँ क्लिक करें",
+  "subtitles.lighton.flashlight_on": "टॉर्च चालू हुई",
+  "subtitles.lighton.flashlight_off": "टॉर्च बंद हुई"
+}

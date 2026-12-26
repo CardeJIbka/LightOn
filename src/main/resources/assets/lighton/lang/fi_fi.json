@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Sytytin",
+  "item.lighton.flashlight": "Taskulamppu",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Peruspelin valonlähteet (kokeellinen)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Soihdut, lamput, laava ja muut valonlähteet käyttävät Light On! -valaistusta sekä maailmassa että kädessä. Voi aiheuttaa valaistusvirheitä ja heikentää kuvataajuutta. Oletuksena pois käytöstä.",
+  "item.lighton.battery": "Paristo",
+  "item.lighton.battery.hint": "Pidä taskulamppua toisessa kädessä ja napsauta hiiren oikeaa painiketta vaihtonäppäin pohjassa",
+  "subtitles.lighton.flashlight_on": "Taskulamppu syttyy",
+  "subtitles.lighton.flashlight_off": "Taskulamppu sammuu"
+}

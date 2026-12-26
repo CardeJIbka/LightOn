@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Tändare",
+  "item.lighton.flashlight": "Ficklampa",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Ljuskällor från grundspelet (experimentellt)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Facklor, lampor, lava och andra ljuskällor använder belysningen från Light On! både i världen och i handen. Kan orsaka ljusfel och lägre bildfrekvens. Avstängt som standard.",
+  "item.lighton.battery": "Batteri",
+  "item.lighton.battery.hint": "Håll ficklampan i andra handen och tryck på Skift + högerklick",
+  "subtitles.lighton.flashlight_on": "Ficklampan tänds",
+  "subtitles.lighton.flashlight_off": "Ficklampan släcks"
+}

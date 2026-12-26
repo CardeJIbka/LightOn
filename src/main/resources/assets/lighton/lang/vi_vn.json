@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Bật lửa",
+  "item.lighton.flashlight": "Đèn pin",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Nguồn sáng gốc của trò chơi (thử nghiệm)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Đuốc, đèn, dung nham và các nguồn sáng khác dùng hiệu ứng chiếu sáng của Light On! cả khi được đặt trong thế giới lẫn khi cầm trên tay. Có thể gây lỗi ánh sáng và giảm FPS. Mặc định tắt.",
+  "item.lighton.battery": "Pin",
+  "item.lighton.battery.hint": "Cầm đèn pin ở tay kia, giữ Shift rồi nhấp chuột phải",
+  "subtitles.lighton.flashlight_on": "Đèn pin bật",
+  "subtitles.lighton.flashlight_off": "Đèn pin tắt"
+}

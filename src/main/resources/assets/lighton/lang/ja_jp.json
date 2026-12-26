@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "ライター",
+  "item.lighton.flashlight": "懐中電灯",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "バニラの光源（試験的機能）",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "設置した松明やランプ、溶岩などの光源と、手に持った光源に Light On! の照明を適用します。光の表示に不具合が生じたり、FPS が低下したりする場合があります。初期設定ではオフです。",
+  "item.lighton.battery": "電池",
+  "item.lighton.battery.hint": "もう片方の手に懐中電灯を持ち、Shift キーを押しながら右クリック",
+  "subtitles.lighton.flashlight_on": "懐中電灯が点く",
+  "subtitles.lighton.flashlight_off": "懐中電灯が消える"
+}

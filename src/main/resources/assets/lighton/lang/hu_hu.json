@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Öngyújtó",
+  "item.lighton.flashlight": "Zseblámpa",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Az alapjáték fényforrásai (kísérleti)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "A fáklyák, lámpák, láva és más fényforrások a világban és kézben tartva is a Light On! világítását használják. Világítási hibákat és FPS-csökkenést okozhat. Alapértelmezés szerint kikapcsolva.",
+  "item.lighton.battery": "Elem",
+  "item.lighton.battery.hint": "Tartsd a zseblámpát a másik kezedben, majd a Shiftet lenyomva kattints jobb gombbal",
+  "subtitles.lighton.flashlight_on": "Zseblámpa bekapcsol",
+  "subtitles.lighton.flashlight_off": "Zseblámpa kikapcsol"
+}

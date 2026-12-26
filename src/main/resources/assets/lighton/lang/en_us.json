@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Lighter",
+  "item.lighton.flashlight": "Flashlight",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Vanilla light sources (experimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Torches, lamps, lava etc. (placed and held) use Light On lighting. Experimental: may cause lighting glitches and FPS drops. Off by default.",
+  "item.lighton.battery": "Battery",
+  "item.lighton.battery.hint": "Shift + right click with the flashlight in the other hand",
+  "subtitles.lighton.flashlight_on": "Flashlight clicks on",
+  "subtitles.lighton.flashlight_off": "Flashlight clicks off"
+}

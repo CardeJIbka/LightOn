@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Briquet",
+  "item.lighton.flashlight": "Lampe torche",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Sources lumineuses du jeu de base (expérimental)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Les torches, les lampes, la lave et les autres sources de lumière utilisent l’éclairage de Light On! dans le monde et en main. Des défauts d’éclairage et des baisses de FPS sont possibles. Désactivé par défaut.",
+  "item.lighton.battery": "Pile",
+  "item.lighton.battery.hint": "Avec la lampe torche dans l’autre main, faites Maj + clic droit",
+  "subtitles.lighton.flashlight_on": "La lampe torche s’allume",
+  "subtitles.lighton.flashlight_off": "La lampe torche s’éteint"
+}

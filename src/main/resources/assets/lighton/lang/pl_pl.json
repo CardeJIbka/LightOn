@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Zapalniczka",
+  "item.lighton.flashlight": "Latarka",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Źródła światła z podstawowej gry (eksperymentalne)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Pochodnie, lampy, lawa i inne źródła światła w świecie i w dłoni korzystają z oświetlenia Light On! Mogą wystąpić błędy oświetlenia i spadki FPS. Domyślnie wyłączone.",
+  "item.lighton.battery": "Bateria",
+  "item.lighton.battery.hint": "Trzymaj latarkę w drugiej ręce i naciśnij Shift + PPM",
+  "subtitles.lighton.flashlight_on": "Kliknięcie włączanej latarki",
+  "subtitles.lighton.flashlight_off": "Kliknięcie wyłączanej latarki"
+}

@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "Accendino",
+  "item.lighton.flashlight": "Torcia elettrica",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "Fonti di luce del gioco base (sperimentale)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "Torce, lampade, lava e altre fonti di luce usano l’illuminazione di Light On! sia nel mondo che in mano. Può causare difetti di illuminazione e cali di FPS. Disattivata per impostazione predefinita.",
+  "item.lighton.battery": "Batteria",
+  "item.lighton.battery.hint": "Con la torcia elettrica nell’altra mano, premi Maiusc + clic destro",
+  "subtitles.lighton.flashlight_on": "La torcia elettrica si accende",
+  "subtitles.lighton.flashlight_off": "La torcia elettrica si spegne"
+}

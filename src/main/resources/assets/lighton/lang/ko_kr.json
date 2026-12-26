@@ -1,0 +1,12 @@
+{
+  "itemGroup.lighton": "Light On!",
+  "item.lighton.lighter": "라이터",
+  "item.lighton.flashlight": "손전등",
+  "lighton.configuration.title": "Light On!",
+  "lighton.configuration.experimentalVanillaLights": "기본 게임 광원 (실험적)",
+  "lighton.configuration.experimentalVanillaLights.tooltip": "세계에 설치하거나 손에 든 횃불, 램프, 용암 등의 광원에 Light On! 조명을 적용합니다. 조명 오류나 FPS 저하가 발생할 수 있습니다. 기본적으로 꺼져 있습니다.",
+  "item.lighton.battery": "건전지",
+  "item.lighton.battery.hint": "다른 손에 손전등을 들고 Shift 키를 누른 채 우클릭하세요",
+  "subtitles.lighton.flashlight_on": "손전등이 켜짐",
+  "subtitles.lighton.flashlight_off": "손전등이 꺼짐"
+}
